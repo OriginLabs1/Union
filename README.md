@@ -1,3 +1,5 @@
+> **Archived:** Union v0.1.0 legacy baseline. Active v0.2.0 native Android + Rust development has moved to [OriginLabs1/Union-project](https://github.com/OriginLabs1/Union-project). This repository is preserved read-only for history and releases.
+
 # Union
 
 **One connected environment for communication, community, learning, experiences, presence, intelligence, economic coordination and stewardship.**
